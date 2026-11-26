@@ -34,6 +34,13 @@ const TEAM = [
     bio: "Manages daily administration, financial processes, and team coordination. Her role focuses on keeping  everything organized and running smoothly to support the team and deliver excellent results.",
     photo: "/images/team/financeAdminOfficer.webp",
   },
+   {
+    slug: "oyekunbi",
+    name: "Oyebode Oyekunbi",
+    role: "Head, Admin and Finance",
+    bio: "Oyebode Azeezat Oyekunbi is the Lead, Admin & Finance at Creoaks Design and Print Services. She oversees administrative operations, financial management, and compliance, ensuring efficient workflows, transparent financial practices, and adherence to regulatory standards. With a keen eye for detail and a commitment to operational excellence, she plays a key role in driving accountability, organizational efficiency, and sustainable growth at Creoaks.",
+    photo: "/images/team/headAdminFinance.webp",
+  },
   {
     slug: "ola",
     name: "Ola",
